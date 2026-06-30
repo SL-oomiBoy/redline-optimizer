@@ -107,3 +107,7 @@ The workspace contains a preconfigured [**.gitignore**](file:///d:/fivem%20scrip
 - GTA V binary decryption keys (`bin/keys/`).
 - Local absolute paths or vehicle files uploaded by users (`backend/uploads/` & `backend/jobs.json`).
 - Heavy build bundles or `node_modules/` folders.
+
+---
+
+**Project by Omiya with ❤️ **
