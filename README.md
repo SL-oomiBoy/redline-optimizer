@@ -38,8 +38,8 @@ This project consists of a modern **React + Vite** frontend and a **Fastify (Nod
 
 1. **Clone the Repository:**
    ```bash
-   git clone https://github.com/yourusername/fivem-vehicle-converter.git
-   cd fivem-vehicle-converter
+   git clone git remote add origin https://github.com/SL-oomiBoy/redline-optimizer.git
+   cd redline-optimizer
    ```
 
 2. **Add GTA V Decryption Keys (Required):**
