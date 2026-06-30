@@ -1,0 +1,82 @@
+@import "tailwindcss";
+
+@theme {
+  --color-darkBg: #090a10;
+  --color-darkCard: rgba(18, 20, 38, 0.55);
+  --color-accentCyan: #00f2fe;
+  --color-accentViolet: #7f5af0;
+  
+  --shadow-glow: 0 0 20px rgba(0, 242, 254, 0.12);
+  --shadow-glowHover: 0 0 35px rgba(0, 242, 254, 0.28);
+}
+
+@layer base {
+  body {
+    @apply bg-darkBg text-gray-200 font-sans antialiased overflow-x-hidden;
+    background-image: 
+      radial-gradient(circle at 15% 20%, rgba(127, 90, 240, 0.06) 0%, transparent 45%),
+      radial-gradient(circle at 85% 80%, rgba(0, 242, 254, 0.05) 0%, transparent 45%),
+      radial-gradient(circle at 50% 50%, rgba(9, 10, 16, 1) 0%, rgba(5, 5, 8, 1) 100%);
+    background-attachment: fixed;
+  }
+}
+
+/* Glassmorphism Classes */
+.glass-panel {
+  background: rgba(18, 20, 38, 0.55);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.glass-panel-heavy {
+  background: rgba(13, 14, 28, 0.85);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #090a10;
+}
+::-webkit-scrollbar-thumb {
+  background: #1e213a;
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #2d3159;
+}
+
+/* Micro-animations */
+@keyframes pulseGlow {
+  0%, 100% {
+    box-shadow: 0 0 15px rgba(0, 242, 254, 0.1);
+    border-color: rgba(0, 242, 254, 0.2);
+  }
+  50% {
+    box-shadow: 0 0 25px rgba(0, 242, 254, 0.25);
+    border-color: rgba(0, 242, 254, 0.6);
+  }
+}
+
+.animate-pulse-glow {
+  animation: pulseGlow 3s infinite;
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+.animate-float {
+  animation: float 4s ease-in-out infinite;
+}

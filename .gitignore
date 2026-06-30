@@ -1,0 +1,39 @@
+# Dependency directories
+node_modules/
+/node_modules/
+/*/node_modules/
+
+# Production / build outputs
+dist/
+/backend/dist/
+/frontend/dist/
+
+# Backend uploads, temporary and processed directories
+/backend/temp/*
+/backend/uploads/*
+/backend/output/*
+/backend/jobs.json
+
+# Keep placeholder .gitkeep files in these directories
+!/backend/temp/.gitkeep
+!/backend/uploads/.gitkeep
+!/backend/output/.gitkeep
+
+# GTA V decryption keys/binary keys
+/bin/keys/
+
+# Local/environment files
+.env
+.env.local
+.env.*.local
+*.log
+
+# Editor configurations
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.DS_Store
